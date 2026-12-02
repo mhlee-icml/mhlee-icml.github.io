@@ -12,7 +12,7 @@
   },
   {
     "group": "undergraduate",
-    "name": "김예훈",
+    "name": "김예훈 / Yehoon Kim",
     "role": "Undergraduate Researcher",
     "status": "current",
     "department": "Department of Electrical Engineering",
@@ -22,7 +22,7 @@
   },
   {
     "group": "undergraduate",
-    "name": "길순형",
+    "name": "길순형 / Soonhyung Kil",
     "role": "Undergraduate Researcher",
     "status": "current",
     "department": "Department of Electrical Engineering",
@@ -32,7 +32,7 @@
   },
   {
     "group": "undergraduate",
-    "name": "장윤서",
+    "name": "장윤서 / Yoonseo Jang",
     "role": "Undergraduate Researcher",
     "status": "current",
     "department": "Department of Embedded Systems Engineering",
@@ -42,7 +42,7 @@
   },
   {
     "group": "undergraduate",
-    "name": "Jang Dong Hyeok",
+    "name": "장동혁 / Jang Dong Hyeok",
     "role": "Undergraduate Researcher",
     "status": "current",
     "department": "Department of Computer Science and Engineering",
@@ -60,7 +60,7 @@
   {
     "group": "alumni",
     "name": "정우진 / Woojin Jeong",
-    "image": "/assets/img/woo.jpg",
+    "image": "/assets/img/woo-profile.jpg",
     "biography": "content/people/about_woo.md"
   }
 ]
