@@ -951,6 +951,14 @@
         "news": 2,
         "videos": 3
       }
+    },
+    {
+      "date": "2026-12-21",
+      "reason": "User requested removing the incoming label from Sion Jeong's profile and redeploying the site.",
+      "person": "정시온 / Sion Jeong",
+      "previous_status": "incoming",
+      "status": "current",
+      "note": "Supersedes the earlier incoming display for Sion Jeong. The existing template now displays the master's student profile without Incoming or 합류 예정. Name, role, department, email, research interests, portrait bytes and member order remain unchanged."
     }
   ]
 }
