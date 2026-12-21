@@ -912,6 +912,45 @@
         "news": 2,
         "videos": 3
       }
+    },
+    {
+      "date": "2026-12-21",
+      "reason": "User requested adding Sion Jeong as an incoming master's student and supplied a portrait, email, department and research interests.",
+      "person": "정시온 / Sion Jeong",
+      "group": "graduate",
+      "role": "M.S. Student",
+      "status": "incoming",
+      "department": "Department of Future Mobility",
+      "department_ko": "미래모빌리티학과",
+      "biography": "content/people/about_sion_jeong.md",
+      "email": "wjdtldhs122@naver.com",
+      "research_interests_original": "최적제어,드론군집제어, AI 기반 실시간제어/무인 자율주행 시스템",
+      "research_interests_english": [
+        "Optimal Control",
+        "Drone Swarm Control",
+        "AI-based Real-time Control",
+        "Unmanned Autonomous Driving Systems"
+      ],
+      "image": {
+        "original_path": "Sion Jeong.jpg",
+        "path": "assets/img/sion_jeong.jpg",
+        "bytes": 15402,
+        "sha256": "3fb355cedd9679ac2926f50b5fa3fca5db80951544d6efc8dc20d231725c3f2d",
+        "width": 308,
+        "height": 400
+      },
+      "note": "Appended after Hyeongjin Kim in Graduate students using the existing member card and shared 4:5 portrait display size. Original portrait bytes and resolution are preserved. Incoming status reflects the user's stated future admission; no admission date was inferred. Existing member order, profile connections, biographies and image bytes are unchanged.",
+      "current_counts": {
+        "images": 33,
+        "biographies": 8,
+        "registered_people": 8,
+        "graduate_students": 2,
+        "incoming_graduate_students": 1,
+        "undergraduate_researchers": 4,
+        "alumni": 2,
+        "news": 2,
+        "videos": 3
+      }
     }
   ]
 }

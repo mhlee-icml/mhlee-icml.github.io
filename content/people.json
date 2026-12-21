@@ -11,6 +11,16 @@
     "biography": "content/people/about_hj_kim.md"
   },
   {
+    "group": "graduate",
+    "name": "정시온 / Sion Jeong",
+    "role": "M.S. Student",
+    "status": "incoming",
+    "department": "Department of Future Mobility",
+    "department_ko": "미래모빌리티학과",
+    "image": "/assets/img/sion_jeong.jpg",
+    "biography": "content/people/about_sion_jeong.md"
+  },
+  {
     "group": "undergraduate",
     "name": "김예훈 / Yehoon Kim",
     "role": "Undergraduate Researcher",

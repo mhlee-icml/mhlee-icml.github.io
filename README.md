@@ -72,15 +72,15 @@ GitHub Pages 배포는 `.github/workflows/pages.yml`이 담당합니다. `main` 
 | [content/pages/professor.md](content/pages/professor.md) | 교수 소개, 학력·경력·강의·과제·논문·특허·학술활동·수상 원문 |
 | [content/pages/research-fields.md](content/pages/research-fields.md) | 연구 분야 3개, 설명과 연구 이미지 10개의 연결 |
 | [content/pages/join-us.md](content/pages/join-us.md) | 대학원 진학·학부연구 참여 모집과 연구실 홍보, 교수 이메일 문의 안내 |
-| [content/people.json](content/people.json) | 현재 대학원생 1명·학부연구생 4명과 졸업생 2명의 이름·소속·사진·소개 연결 |
-| [content/people/](content/people/) | 김형진·김예훈·길순형·장윤서·Jang Dong Hyeok 소개 각 1개와 김시현·정우진 졸업생 소개 2개, 총 7개 |
+| [content/people.json](content/people.json) | 대학원생 2명(입학 예정 1명 포함)·학부연구생 4명과 졸업생 2명의 이름·소속·사진·소개 연결 |
+| [content/people/](content/people/) | 김형진·정시온·김예훈·길순형·장윤서·Jang Dong Hyeok 소개 각 1개와 김시현·정우진 졸업생 소개 2개, 총 8개 |
 | [content/news/](content/news/) | KAIST Mobility Challenge 대상 브릿지경제 보도와 RoboCup 2026 SML 우승 중앙일보 보도 |
 | [content/videos.json](content/videos.json) | 연구 영상 3개의 YouTube 주소·제목·캡션 |
 | [content/platforms.json](content/platforms.json) | 홈 연구 플랫폼 5개의 사진·설명·기술 또는 연구 분야·영상 이동 링크와 제공 원문·근거 |
-| [assets/img/](assets/img/) | 연구실 사진·로고·연구 도표·포스터 원본 31개 |
+| [assets/img/](assets/img/) | 연구실 사진·로고·연구 도표·포스터 이미지 33개 |
 | [content/inventory.json](content/inventory.json) | 원본·새 경로, SHA-256, 제거 분류와 확인 사항 |
 
-기존 이미지 17개는 이름·경로·파일 내용이 원본과 동일합니다. 새로 제공된 `yh_kim.jpg`, `ys_jang.jpg`, `sh_kil.png`, `hj_kim.jpg`, `jadahk.png`, 연구 사진 5개, RoboCup 우승 사진 1개와 새 로고 2개는 파일 내용을 변경하지 않고 `assets/img/`에 저장했습니다. 2026-11-19 사용자 요청으로 정우진의 `woo.jpg` 원본도 Git 이력에서 복구해 현재 이미지가 31개입니다. 기존 연구실 로고 `icmllogo.png`, 행사 사진 `kaistimg.png`, 한국어 연구 포스터 `labhomepage.png`도 원본 그대로 보존합니다. 김시현의 소개 원본을 유지하고 정우진은 졸업생으로만 등록했습니다. 사용자가 삭제한 다인·기현의 소개와 사진은 구성원 목록에서도 제외했습니다.
+기존 이미지 17개는 이름·경로·파일 내용이 원본과 동일합니다. 새로 제공된 `yh_kim.jpg`, `ys_jang.jpg`, `sh_kil.png`, `hj_kim.jpg`, `jadahk.png`, 연구 사진 5개, RoboCup 우승 사진 1개와 새 로고 2개는 파일 내용을 변경하지 않고 `assets/img/`에 저장했습니다. 2026-11-19 사용자 요청으로 정우진의 `woo.jpg` 원본도 Git 이력에서 복구해 당시 이미지가 31개였습니다. 기존 연구실 로고 `icmllogo.png`, 행사 사진 `kaistimg.png`, 한국어 연구 포스터 `labhomepage.png`도 원본 그대로 보존합니다. 김시현의 소개 원본을 유지하고 정우진은 졸업생으로만 등록했습니다. 사용자가 삭제한 다인·기현의 소개와 사진은 구성원 목록에서도 제외했습니다.
 
 사이드바에는 사용자가 최종 선택한 네이비 배경 가로형 로고 `icml-logo-wide-dark.png`를 사용합니다. 원래 파일명은 `네이비 배경의 ICML LAB 로봇 로고.png`이며 1774×887 원본을 이름만 바꿔 저장했습니다. 앞서 저장한 흰색 정사각형 로고 `icml-logo-square-light.png`(원래 파일명 `중앙 정렬 ICML LAB 로봇 로고-3.png`, 1254×1254)도 유지하여 새 로고 원본은 총 2개입니다. 기존 `icmllogo.png` 역시 덮어쓰지 않습니다. 현재 표시에는 최종 선택을 적용하고 이전 선택·저장 요청은 `content/inventory.json`의 과거 기록으로 보존합니다.
 
@@ -97,6 +97,8 @@ ERP-42와 Smart Stroller의 두 문장 설명과 **Core technology**는 사용�
 교수·연구 소개는 글과 의미 있는 HTML 구조를 유지하면서 테마의 CSS, 클래스, Liquid 표현식과 표시 설정을 제거했습니다. 이미지 경로와 대체 텍스트, 이메일 링크, 모든 문구와 목록 순서를 보존했습니다. 홈 본문은 원래 비어 있었으며 연구실 전체 명칭과 홈 이미지 연결은 `site.json`에 있습니다.
 
 김형진 / Hyeongjin Kim은 **Graduate students** 구역의 **Integrated M.S.–Ph.D. Student**로 표시합니다. 소속 줄은 사용자 요청 문구인 **Co-Advisor : Jun Moon, Hanyang University**로 표시하고, **Department of Electrical Engineering / 전기공학과**를 함께 유지합니다. 공개 이메일은 `ky942400@hanyang.ac.kr`, 연구 관심분야는 Reinforcement Learning / Intelligent Manipulation / Intelligent Robotics입니다. 소개 원본은 `content/people/about_hj_kim.md`이며 추가된 `author.jpg` 사진을 원본 내용 그대로 `hj_kim.jpg`로 정리해 연결했습니다. 다른 구성원과 같은 크기와 4:5 표시 비율을 사용합니다. 대학원생 구역은 교수 소개 다음, 학부연구생 구역 앞에 배치합니다.
+
+2026-12-21 사용자 요청으로 **정시온 / Sion Jeong**을 김형진 다음 **Graduate students**에 추가했습니다. **M.S. Student**, **Department of Future Mobility / 미래모빌리티학과**를 표시하며, 석사과정 입학 예정이므로 `status: incoming`으로 등록해 **Incoming · 합류 예정**을 함께 표시합니다. 공개 이메일은 `wjdtldhs122@naver.com`, 연구 관심분야는 Optimal Control / Drone Swarm Control / AI-based Real-time Control / Unmanned Autonomous Driving Systems입니다. 소개는 `content/people/about_sion_jeong.md`에 저장하고, 사용자 제공 `Sion Jeong.jpg`는 원본 바이트와 308×400 해상도를 유지해 `assets/img/sion_jeong.jpg`로 옮겨 연결했습니다. 다른 학생과 같은 카드 형식과 공통 4:5 사진 규격을 사용합니다. 제공된 한국어 관심분야 원문과 사진 해시는 `content/inventory.json`의 후속 기록에 보존하며, 구체적인 입학일은 정하지 않았습니다.
 
 사용자 확인에 따라 학부연구생은 **김예훈 → 길순형 → 장윤서 → Jang Dong Hyeok** 순서의 현재 참여 구성원(`status: current`)입니다. 김예훈·길순형은 전기공학과(Department of Electrical Engineering), 장윤서는 임베디드 시스템 공학과(Department of Embedded Systems Engineering)로 표시합니다. 김예훈은 `yh_kim.jpg`와 `content/people/about_yh_kim.md`를 연결했습니다. 장윤서는 `ys_jang.jpg`와 `content/people/about_ys_jang.md`에 이메일 `jyoonseo45@gmail.com`, 관심분야 Robot Control / Robot Manipulators / Robot Path Planning을 연결했습니다. 길순형은 `content/people/about_sh_kil.md`에 이메일 `kilsh1210@inu.ac.kr`, 관심분야 Drone Swarm Control / Reinforcement Learning을 연결했습니다. 길순형의 사진은 사용자 제공 파일 `자연스러운 고해상도 인물 사진 복원.png`를 원본 내용 그대로 `sh_kil.png`로 정리해 연결했습니다. 다른 구성원과 같은 크기와 4:5 표시 비율을 사용합니다. 모든 프로필 이메일은 클릭 가능한 메일 링크입니다. 졸업생의 기존 연결은 유지합니다.
 
