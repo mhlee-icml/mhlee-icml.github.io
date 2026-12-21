@@ -12,6 +12,16 @@
   },
   {
     "group": "graduate",
+    "name": "장윤서 / Yoonseo Jang",
+    "role": "M.S. Student",
+    "status": "current",
+    "department": "Department of Electrical Engineering",
+    "department_ko": "전기공학과",
+    "image": "/assets/img/ys_jang.jpg",
+    "biography": "content/people/about_ys_jang.md"
+  },
+  {
+    "group": "graduate",
     "name": "정시온 / Sion Jeong",
     "role": "M.S. Student",
     "status": "current",
@@ -39,16 +49,6 @@
     "department_ko": "전기공학과",
     "image": "/assets/img/sh_kil.png",
     "biography": "content/people/about_sh_kil.md"
-  },
-  {
-    "group": "undergraduate",
-    "name": "장윤서 / Yoonseo Jang",
-    "role": "Undergraduate Researcher",
-    "status": "current",
-    "department": "Department of Embedded Systems Engineering",
-    "department_ko": "임베디드 시스템 공학과",
-    "image": "/assets/img/ys_jang.jpg",
-    "biography": "content/people/about_ys_jang.md"
   },
   {
     "group": "undergraduate",

@@ -959,6 +959,49 @@
       "previous_status": "incoming",
       "status": "current",
       "note": "Supersedes the earlier incoming display for Sion Jeong. The existing template now displays the master's student profile without Incoming or 합류 예정. Name, role, department, email, research interests, portrait bytes and member order remain unchanged."
+    },
+    {
+      "date": "2026-12-21",
+      "reason": "User requested moving Yoonseo Jang to Graduate students as a current master's student in Electrical Engineering, between Hyeongjin Kim and Sion Jeong.",
+      "person": "장윤서 / Yoonseo Jang",
+      "previous_group": "undergraduate",
+      "group": "graduate",
+      "previous_role": "Undergraduate Researcher",
+      "role": "M.S. Student",
+      "status": "current",
+      "previous_department": "Department of Embedded Systems Engineering",
+      "previous_department_ko": "임베디드 시스템 공학과",
+      "department": "Department of Electrical Engineering",
+      "department_ko": "전기공학과",
+      "graduate_order": [
+        "김형진 / Hyeongjin Kim",
+        "장윤서 / Yoonseo Jang",
+        "정시온 / Sion Jeong"
+      ],
+      "undergraduate_order": [
+        "김예훈 / Yehoon Kim",
+        "길순형 / Soonhyung Kil",
+        "장동혁 / Jang Dong Hyeok"
+      ],
+      "image": "/assets/img/ys_jang.jpg",
+      "biography": "content/people/about_ys_jang.md",
+      "email": "yomi0415@inu.ac.kr",
+      "research_interests": [
+        "Robot Control",
+        "Robot Manipulators",
+        "Robot Path Planning"
+      ],
+      "note": "Supersedes Yoonseo Jang's earlier undergraduate group and Embedded Systems Engineering department. Existing email, biography, research interests and portrait bytes remain unchanged; README now reflects the existing profile email. No admission date or incoming label was added. Other profile details and alumni remain unchanged.",
+      "current_counts": {
+        "images": 33,
+        "biographies": 8,
+        "registered_people": 8,
+        "graduate_students": 3,
+        "undergraduate_researchers": 3,
+        "alumni": 2,
+        "news": 2,
+        "videos": 3
+      }
     }
   ]
 }
